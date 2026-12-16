@@ -6,7 +6,7 @@ description = "A convenient way to open xcodeproj/xcworkspace from a command lin
 edition = "2021"
 
 [dependencies]
-walkdir = "2"
+walkdir = "3"
 clap = { version = "4.6", features = ["derive"] }
 main_error = "0.1"
 
